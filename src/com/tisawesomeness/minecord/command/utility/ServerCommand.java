@@ -174,7 +174,7 @@ public class ServerCommand extends SlashCommand {
                 return;
             }
         } catch (IOException | JsonSyntaxException ex) {
-            m += ":x: " + getPingErrorType(ex).getErrorMessage(address);
+            m += ":x: " + getPingErrorType(ex).getErrorMessage(address) + "\n" + getHint(address.getHost());
             e.getHook().sendMessage(m).queue();
             return;
         }
@@ -278,16 +278,15 @@ public class ServerCommand extends SlashCommand {
         GENERIC, UNKNOWN_HOST, PORT_UNREACHABLE, TIMEOUT, READ_TIMEOUT, END_OF_STREAM, INVALID_DATA;
 
         public String getErrorMessage(ServerAddress address) {
-            String hint = getHint(address.getHost());
             switch (this) {
                 case GENERIC:
-                    return String.format("An error occurred trying to ping `%s`.\n%s", address.hostAndPort(), hint);
+                    return String.format("An error occurred trying to ping `%s`.", address.hostAndPort());
                 case UNKNOWN_HOST:
-                    return String.format("The server `%s` is down or unreachable.\n%s", address.hostAndPort(), hint);
+                    return String.format("The server `%s` is down or unreachable.", address.hostAndPort());
                 case PORT_UNREACHABLE:
-                    return String.format("The server `%s` cannot be reached on port `%d`.\n%s", address.getHost(), address.getPort(), hint);
+                    return String.format("The server `%s` cannot be reached on port `%d`.", address.getHost(), address.getPort());
                 case TIMEOUT:
-                    return String.format("The connection timed out while trying to ping `%s`.\n%s", address.hostAndPort(), hint);
+                    return String.format("The connection timed out while trying to ping `%s`.", address.hostAndPort());
                 case READ_TIMEOUT:
                     return String.format("The server `%s` took too long to respond.", address.hostAndPort());
                 case END_OF_STREAM:
@@ -298,18 +297,19 @@ public class ServerCommand extends SlashCommand {
                     throw new AssertionError("unreachable");
             }
         }
-        private static String getHint(String host) {
-            if (Config.getWarnOnLocalPing() && isLocal(host)) {
-                return "You are trying to connect to a local address. Try using the server's external IP or hostname instead.";
-            } else if (!host.equals(host.toLowerCase())) {
-                return "Try using lowercase letters.";
-            } else {
-                return "Did you spell it correctly?";
-            }
+    }
+
+    private static String getHint(String host) {
+        if (Config.getWarnOnLocalPing() && isLocal(host)) {
+            return "You are trying to connect to a local address. Try using the server's external IP or hostname instead.";
+        } else if (!host.equals(host.toLowerCase())) {
+            return "Try using lowercase letters.";
+        } else {
+            return "Did you spell it correctly?";
         }
-        private static boolean isLocal(String host) {
-            return !host.contains(".") || NetUtil.getAddress(host).map(Inet4Address::isSiteLocalAddress).orElse(false);
-        }
+    }
+    private static boolean isLocal(String host) {
+        return !host.contains(".") || NetUtil.getAddress(host).map(Inet4Address::isSiteLocalAddress).orElse(false);
     }
 
     private static String getMessage(@NonNull Favicon.PngError error) {

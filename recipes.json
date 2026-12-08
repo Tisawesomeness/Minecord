@@ -3334,7 +3334,12 @@
       "minecraft:glistering_melon_slice",
       "minecraft:sugar",
       "minecraft:magma_cream",
-      "minecraft:redstone"
+      "minecraft:redstone",
+      "minecraft:breeze_rod",
+      "minecraft:stone",
+      "minecraft:cobweb",
+      "minecraft:slime_block",
+      "minecraft:ice_ball"
     ],
     "type": "minecraft.brewing",
     "properties": {
@@ -7287,7 +7292,12 @@
       "minecraft:glistering_melon_slice",
       "minecraft:sugar",
       "minecraft:magma_cream",
-      "minecraft:redstone"
+      "minecraft:redstone",
+      "minecraft:breeze_rod",
+      "minecraft:stone",
+      "minecraft:cobweb",
+      "minecraft:slime_block",
+      "minecraft:ice_ball"
     ],
     "type": "minecraft.brewing",
     "properties": {
@@ -7659,7 +7669,12 @@
       "minecraft:glistering_melon_slice",
       "minecraft:sugar",
       "minecraft:magma_cream",
-      "minecraft:redstone"
+      "minecraft:redstone",
+      "minecraft:breeze_rod",
+      "minecraft:stone",
+      "minecraft:cobweb",
+      "minecraft:slime_block",
+      "minecraft:ice_ball"
     ],
     "type": "minecraft.brewing",
     "properties": {
@@ -23363,24 +23378,6 @@
       "version": "1.20.5"
     }
   },
-  "mundane_potion_from_trial_reagents": {
-    "result": {
-      "id": "minecraft.potion.effect.mundane"
-    },
-    "reagent": [
-      "minecraft:breeze_rod",
-      "minecraft:stone",
-      "minecraft:cobweb",
-      "minecraft:slime_block"
-    ],
-    "type": "minecraft.brewing",
-    "properties": {
-      "animated": true,
-      "feature_flag": "1.21",
-      "version": "1.20.5"
-    },
-    "base": "minecraft.potion.effect.water"
-  },
   "oozing_lingering_potion": {
     "result": {
       "id": "minecraft.lingering_potion.effect.oozing"
@@ -23416,24 +23413,6 @@
       "version": "1.20.5"
     },
     "base": "minecraft.potion.effect.oozing"
-  },
-  "splash_mundane_potion_from_trial_reagents": {
-    "result": {
-      "id": "minecraft.splash_potion.effect.mundane"
-    },
-    "reagent": [
-      "minecraft:breeze_rod",
-      "minecraft:stone",
-      "minecraft:cobweb",
-      "minecraft:slime_block"
-    ],
-    "type": "minecraft.brewing",
-    "properties": {
-      "animated": true,
-      "feature_flag": "1.21",
-      "version": "1.20.5"
-    },
-    "base": "minecraft.splash_potion.effect.water"
   },
   "tipped_arrow_infested": {
     "result": {
@@ -31010,6 +30989,814 @@
     },
     "properties": {
       "version": "26.3"
+    }
+  },
+  "calcite_pillar": {
+    "result": {
+      "count": 2,
+      "id": "minecraft:calcite_pillar"
+    },
+    "pattern": [
+      "#",
+      "#"
+    ],
+    "type": "minecraft:crafting_shaped",
+    "key": {
+      "#": "minecraft:calcite"
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "calcite_pillar_from_calcite_stonecutting": {
+    "result": {
+      "id": "minecraft:calcite_pillar"
+    },
+    "ingredient": "minecraft:calcite",
+    "type": "minecraft:stonecutting",
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "calcite_slab": {
+    "result": {
+      "count": 6,
+      "id": "minecraft:calcite_slab"
+    },
+    "pattern": [
+      "###"
+    ],
+    "type": "minecraft:crafting_shaped",
+    "key": {
+      "#": "minecraft:calcite"
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "calcite_slab_from_calcite_stonecutting": {
+    "result": {
+      "count": 2,
+      "id": "minecraft:calcite_slab"
+    },
+    "ingredient": "minecraft:calcite",
+    "type": "minecraft:stonecutting",
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "calcite_stairs": {
+    "result": {
+      "count": 4,
+      "id": "minecraft:calcite_stairs"
+    },
+    "pattern": [
+      "#  ",
+      "## ",
+      "###"
+    ],
+    "type": "minecraft:crafting_shaped",
+    "key": {
+      "#": "minecraft:calcite"
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "calcite_stairs_from_calcite_stonecutting": {
+    "result": {
+      "id": "minecraft:calcite_stairs"
+    },
+    "ingredient": "minecraft:calcite",
+    "type": "minecraft:stonecutting",
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "calcite_wall": {
+    "result": {
+      "count": 6,
+      "id": "minecraft:calcite_wall"
+    },
+    "pattern": [
+      "###",
+      "###"
+    ],
+    "type": "minecraft:crafting_shaped",
+    "key": {
+      "#": "minecraft:calcite"
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "calcite_wall_from_calcite_stonecutting": {
+    "result": {
+      "id": "minecraft:calcite_wall"
+    },
+    "ingredient": "minecraft:calcite",
+    "type": "minecraft:stonecutting",
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "chiseled_packed_ice": {
+    "result": {
+      "id": "minecraft:chiseled_packed_ice"
+    },
+    "pattern": [
+      "#",
+      "#"
+    ],
+    "type": "minecraft:crafting_shaped",
+    "key": {
+      "#": "minecraft:packed_ice_brick_slab"
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "chiseled_packed_ice_from_packed_ice_bricks_stonecutting": {
+    "result": {
+      "id": "minecraft:chiseled_packed_ice"
+    },
+    "ingredient": "minecraft:packed_ice_bricks",
+    "type": "minecraft:stonecutting",
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "chiseled_packed_ice_from_packed_ice_stonecutting": {
+    "result": {
+      "id": "minecraft:chiseled_packed_ice"
+    },
+    "ingredient": "minecraft:packed_ice",
+    "type": "minecraft:stonecutting",
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "packed_ice_brick_slab": {
+    "result": {
+      "count": 6,
+      "id": "minecraft:packed_ice_brick_slab"
+    },
+    "pattern": [
+      "###"
+    ],
+    "type": "minecraft:crafting_shaped",
+    "key": {
+      "#": "minecraft:packed_ice_bricks"
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "packed_ice_brick_slab_from_packed_ice_bricks_stonecutting": {
+    "result": {
+      "count": 2,
+      "id": "minecraft:packed_ice_brick_slab"
+    },
+    "ingredient": "minecraft:packed_ice_bricks",
+    "type": "minecraft:stonecutting",
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "packed_ice_brick_slab_from_packed_ice_stonecutting": {
+    "result": {
+      "count": 2,
+      "id": "minecraft:packed_ice_brick_slab"
+    },
+    "ingredient": "minecraft:packed_ice",
+    "type": "minecraft:stonecutting",
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "packed_ice_brick_stairs": {
+    "result": {
+      "count": 4,
+      "id": "minecraft:packed_ice_brick_stairs"
+    },
+    "pattern": [
+      "#  ",
+      "## ",
+      "###"
+    ],
+    "type": "minecraft:crafting_shaped",
+    "key": {
+      "#": "minecraft:packed_ice_bricks"
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "packed_ice_brick_stairs_from_packed_ice_bricks_stonecutting": {
+    "result": {
+      "id": "minecraft:packed_ice_brick_stairs"
+    },
+    "ingredient": "minecraft:packed_ice_bricks",
+    "type": "minecraft:stonecutting",
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "packed_ice_brick_stairs_from_packed_ice_stonecutting": {
+    "result": {
+      "id": "minecraft:packed_ice_brick_stairs"
+    },
+    "ingredient": "minecraft:packed_ice",
+    "type": "minecraft:stonecutting",
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "packed_ice_brick_wall": {
+    "result": {
+      "count": 6,
+      "id": "minecraft:packed_ice_brick_wall"
+    },
+    "pattern": [
+      "###",
+      "###"
+    ],
+    "type": "minecraft:crafting_shaped",
+    "key": {
+      "#": "minecraft:packed_ice_bricks"
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "packed_ice_brick_wall_from_packed_ice_bricks_stonecutting": {
+    "result": {
+      "id": "minecraft:packed_ice_brick_wall"
+    },
+    "ingredient": "minecraft:packed_ice_bricks",
+    "type": "minecraft:stonecutting",
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "packed_ice_brick_wall_from_packed_ice_stonecutting": {
+    "result": {
+      "id": "minecraft:packed_ice_brick_wall"
+    },
+    "ingredient": "minecraft:packed_ice",
+    "type": "minecraft:stonecutting",
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "packed_ice_bricks": {
+    "result": {
+      "count": 4,
+      "id": "minecraft:packed_ice_bricks"
+    },
+    "pattern": [
+      "##",
+      "##"
+    ],
+    "type": "minecraft:crafting_shaped",
+    "key": {
+      "#": "minecraft:packed_ice"
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "packed_ice_bricks_from_packed_ice_stonecutting": {
+    "result": {
+      "id": "minecraft:packed_ice_bricks"
+    },
+    "ingredient": "minecraft:packed_ice",
+    "type": "minecraft:stonecutting",
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "polished_calcite": {
+    "result": {
+      "count": 4,
+      "id": "minecraft:polished_calcite"
+    },
+    "pattern": [
+      "SS",
+      "SS"
+    ],
+    "type": "minecraft:crafting_shaped",
+    "key": {
+      "S": "minecraft:calcite"
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "polished_calcite_brick_slab": {
+    "result": {
+      "count": 6,
+      "id": "minecraft:polished_calcite_brick_slab"
+    },
+    "pattern": [
+      "###"
+    ],
+    "type": "minecraft:crafting_shaped",
+    "key": {
+      "#": "minecraft:polished_calcite_bricks"
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "polished_calcite_brick_slab_from_calcite_stonecutting": {
+    "result": {
+      "count": 2,
+      "id": "minecraft:polished_calcite_brick_slab"
+    },
+    "ingredient": "minecraft:calcite",
+    "type": "minecraft:stonecutting",
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "polished_calcite_brick_slab_from_polished_calcite_bricks_stonecutting": {
+    "result": {
+      "count": 2,
+      "id": "minecraft:polished_calcite_brick_slab"
+    },
+    "ingredient": "minecraft:polished_calcite_bricks",
+    "type": "minecraft:stonecutting",
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "polished_calcite_brick_slab_from_polished_calcite_stonecutting": {
+    "result": {
+      "count": 2,
+      "id": "minecraft:polished_calcite_brick_slab"
+    },
+    "ingredient": "minecraft:polished_calcite",
+    "type": "minecraft:stonecutting",
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "polished_calcite_brick_stairs": {
+    "result": {
+      "count": 4,
+      "id": "minecraft:polished_calcite_brick_stairs"
+    },
+    "pattern": [
+      "#  ",
+      "## ",
+      "###"
+    ],
+    "type": "minecraft:crafting_shaped",
+    "key": {
+      "#": "minecraft:polished_calcite_bricks"
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "polished_calcite_brick_stairs_from_calcite_stonecutting": {
+    "result": {
+      "id": "minecraft:polished_calcite_brick_stairs"
+    },
+    "ingredient": "minecraft:calcite",
+    "type": "minecraft:stonecutting",
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "polished_calcite_brick_stairs_from_polished_calcite_bricks_stonecutting": {
+    "result": {
+      "id": "minecraft:polished_calcite_brick_stairs"
+    },
+    "ingredient": "minecraft:polished_calcite_bricks",
+    "type": "minecraft:stonecutting",
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "polished_calcite_brick_stairs_from_polished_calcite_stonecutting": {
+    "result": {
+      "id": "minecraft:polished_calcite_brick_stairs"
+    },
+    "ingredient": "minecraft:polished_calcite",
+    "type": "minecraft:stonecutting",
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "polished_calcite_brick_wall": {
+    "result": {
+      "count": 6,
+      "id": "minecraft:polished_calcite_brick_wall"
+    },
+    "pattern": [
+      "###",
+      "###"
+    ],
+    "type": "minecraft:crafting_shaped",
+    "key": {
+      "#": "minecraft:polished_calcite_bricks"
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "polished_calcite_brick_wall_from_calcite_stonecutting": {
+    "result": {
+      "id": "minecraft:polished_calcite_brick_wall"
+    },
+    "ingredient": "minecraft:calcite",
+    "type": "minecraft:stonecutting",
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "polished_calcite_brick_wall_from_polished_calcite_bricks_stonecutting": {
+    "result": {
+      "id": "minecraft:polished_calcite_brick_wall"
+    },
+    "ingredient": "minecraft:polished_calcite_bricks",
+    "type": "minecraft:stonecutting",
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "polished_calcite_brick_wall_from_polished_calcite_stonecutting": {
+    "result": {
+      "id": "minecraft:polished_calcite_brick_wall"
+    },
+    "ingredient": "minecraft:polished_calcite",
+    "type": "minecraft:stonecutting",
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "polished_calcite_bricks": {
+    "result": {
+      "count": 4,
+      "id": "minecraft:polished_calcite_bricks"
+    },
+    "pattern": [
+      "##",
+      "##"
+    ],
+    "type": "minecraft:crafting_shaped",
+    "key": {
+      "#": "minecraft:polished_calcite"
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "polished_calcite_bricks_from_calcite_stonecutting": {
+    "result": {
+      "id": "minecraft:polished_calcite_bricks"
+    },
+    "ingredient": "minecraft:calcite",
+    "type": "minecraft:stonecutting",
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "polished_calcite_bricks_from_polished_calcite_stonecutting": {
+    "result": {
+      "id": "minecraft:polished_calcite_bricks"
+    },
+    "ingredient": "minecraft:polished_calcite",
+    "type": "minecraft:stonecutting",
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "polished_calcite_from_calcite_stonecutting": {
+    "result": {
+      "id": "minecraft:polished_calcite"
+    },
+    "ingredient": "minecraft:calcite",
+    "type": "minecraft:stonecutting",
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "polished_calcite_slab": {
+    "result": {
+      "count": 6,
+      "id": "minecraft:polished_calcite_slab"
+    },
+    "pattern": [
+      "###"
+    ],
+    "type": "minecraft:crafting_shaped",
+    "key": {
+      "#": "minecraft:polished_calcite"
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "polished_calcite_slab_from_calcite_stonecutting": {
+    "result": {
+      "count": 2,
+      "id": "minecraft:polished_calcite_slab"
+    },
+    "ingredient": "minecraft:calcite",
+    "type": "minecraft:stonecutting",
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "polished_calcite_slab_from_polished_calcite_stonecutting": {
+    "result": {
+      "count": 2,
+      "id": "minecraft:polished_calcite_slab"
+    },
+    "ingredient": "minecraft:polished_calcite",
+    "type": "minecraft:stonecutting",
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "polished_calcite_stairs": {
+    "result": {
+      "count": 4,
+      "id": "minecraft:polished_calcite_stairs"
+    },
+    "pattern": [
+      "#  ",
+      "## ",
+      "###"
+    ],
+    "type": "minecraft:crafting_shaped",
+    "key": {
+      "#": "minecraft:polished_calcite"
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "polished_calcite_stairs_from_calcite_stonecutting": {
+    "result": {
+      "id": "minecraft:polished_calcite_stairs"
+    },
+    "ingredient": "minecraft:calcite",
+    "type": "minecraft:stonecutting",
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "polished_calcite_stairs_from_polished_calcite_stonecutting": {
+    "result": {
+      "id": "minecraft:polished_calcite_stairs"
+    },
+    "ingredient": "minecraft:polished_calcite",
+    "type": "minecraft:stonecutting",
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "polished_calcite_wall": {
+    "result": {
+      "count": 6,
+      "id": "minecraft:polished_calcite_wall"
+    },
+    "pattern": [
+      "###",
+      "###"
+    ],
+    "type": "minecraft:crafting_shaped",
+    "key": {
+      "#": "minecraft:polished_calcite"
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "polished_calcite_wall_from_calcite_stonecutting": {
+    "result": {
+      "id": "minecraft:polished_calcite_wall"
+    },
+    "ingredient": "minecraft:calcite",
+    "type": "minecraft:stonecutting",
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "polished_calcite_wall_from_polished_calcite_stonecutting": {
+    "result": {
+      "id": "minecraft:polished_calcite_wall"
+    },
+    "ingredient": "minecraft:polished_calcite",
+    "type": "minecraft:stonecutting",
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "snow_brick_slab": {
+    "result": {
+      "count": 6,
+      "id": "minecraft:snow_brick_slab"
+    },
+    "pattern": [
+      "###"
+    ],
+    "type": "minecraft:crafting_shaped",
+    "key": {
+      "#": "minecraft:snow_bricks"
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "snow_brick_stairs": {
+    "result": {
+      "count": 4,
+      "id": "minecraft:snow_brick_stairs"
+    },
+    "pattern": [
+      "#  ",
+      "## ",
+      "###"
+    ],
+    "type": "minecraft:crafting_shaped",
+    "key": {
+      "#": "minecraft:snow_bricks"
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "snow_brick_wall": {
+    "result": {
+      "count": 6,
+      "id": "minecraft:snow_brick_wall"
+    },
+    "pattern": [
+      "###",
+      "###"
+    ],
+    "type": "minecraft:crafting_shaped",
+    "key": {
+      "#": "minecraft:snow_bricks"
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "snow_bricks": {
+    "result": {
+      "count": 4,
+      "id": "minecraft:snow_bricks"
+    },
+    "pattern": [
+      "##",
+      "##"
+    ],
+    "type": "minecraft:crafting_shaped",
+    "key": {
+      "#": "minecraft:snow_block"
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "extended_freezing_lingering_potion": {
+    "result": {
+      "id": "minecraft.lingering_potion.effect.freezing.extended"
+    },
+    "reagent": "minecraft:dragon_breath",
+    "type": "minecraft.brewing",
+    "properties": {
+      "version": "26.4"
+    },
+    "base": "minecraft.splash_potion.effect.freezing.extended"
+  },
+  "extended_freezing_potion": {
+    "result": {
+      "id": "minecraft.potion.effect.freezing.extended"
+    },
+    "reagent": "minecraft:redstone",
+    "type": "minecraft.brewing",
+    "properties": {
+      "version": "26.4"
+    },
+    "base": "minecraft.potion.effect.freezing"
+  },
+  "extended_freezing_splash_potion": {
+    "result": {
+      "id": "minecraft.splash_potion.effect.freezing.extended"
+    },
+    "reagent": "minecraft:gunpowder",
+    "type": "minecraft.brewing",
+    "properties": {
+      "version": "26.4"
+    },
+    "base": "minecraft.potion.effect.freezing.extended"
+  },
+  "lingering_extended_freezing_potion": {
+    "result": {
+      "id": "minecraft.lingering_potion.effect.freezing.extended"
+    },
+    "reagent": "minecraft:redstone",
+    "type": "minecraft.brewing",
+    "properties": {
+      "version": "26.4"
+    },
+    "base": "minecraft.lingering_potion.effect.freezing"
+  },
+  "lingering_freezing_potion": {
+    "result": {
+      "id": "minecraft.lingering_potion.effect.freezing"
+    },
+    "reagent": "minecraft:ice_ball",
+    "type": "minecraft.brewing",
+    "properties": {
+      "version": "26.4"
+    },
+    "base": "minecraft.lingering_potion.effect.awkward"
+  },
+  "freezing_lingering_potion": {
+    "result": {
+      "id": "minecraft.lingering_potion.effect.freezing"
+    },
+    "reagent": "minecraft:dragon_breath",
+    "type": "minecraft.brewing",
+    "properties": {
+      "version": "26.4"
+    },
+    "base": "minecraft.splash_potion.effect.freezing"
+  },
+  "freezing_potion": {
+    "result": {
+      "id": "minecraft.potion.effect.freezing"
+    },
+    "reagent": "minecraft:ice_ball",
+    "type": "minecraft.brewing",
+    "properties": {
+      "version": "26.4"
+    },
+    "base": "minecraft.potion.effect.awkward"
+  },
+  "freezing_splash_potion": {
+    "result": {
+      "id": "minecraft.splash_potion.effect.freezing"
+    },
+    "reagent": "minecraft:gunpowder",
+    "type": "minecraft.brewing",
+    "properties": {
+      "version": "26.4"
+    },
+    "base": "minecraft.potion.effect.freezing"
+  },
+  "splash_extended_freezing_potion": {
+    "result": {
+      "id": "minecraft.splash_potion.effect.freezing.extended"
+    },
+    "reagent": "minecraft:redstone",
+    "type": "minecraft.brewing",
+    "properties": {
+      "version": "26.4"
+    },
+    "base": "minecraft.splash_potion.effect.freezing"
+  },
+  "splash_freezing_potion": {
+    "result": {
+      "id": "minecraft.splash_potion.effect.freezing"
+    },
+    "reagent": "minecraft:ice_ball",
+    "type": "minecraft.brewing",
+    "properties": {
+      "version": "26.4"
+    },
+    "base": "minecraft.splash_potion.effect.awkward"
+  },
+  "tipped_arrow_freezing": {
+    "result": {
+      "count": 8,
+      "id": "minecraft.tipped_arrow.effect.freezing"
+    },
+    "material": "minecraft:arrow",
+    "source": "minecraft.lingering_potion.effect.freezing",
+    "type": "minecraft:crafting_imbue",
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "tipped_arrow_freezing_extended": {
+    "result": {
+      "count": 8,
+      "id": "minecraft.tipped_arrow.effect.freezing.extended"
+    },
+    "material": "minecraft:arrow",
+    "source": "minecraft.lingering_potion.effect.freezing.extended",
+    "type": "minecraft:crafting_imbue",
+    "properties": {
+      "version": "26.4"
     }
   },
   "map_cloning_legacy": {

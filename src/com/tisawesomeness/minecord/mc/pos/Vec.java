@@ -17,15 +17,15 @@ public abstract class Vec {
     private static final String RIGHT_BRACKETS = ")]}>";
 
     // Regex used to parse a coordinate
-    // prefix: `([xyz] *[=:]? *)`, matches "x", "x:", "x=", with optional spaces
+    // prefix: `([xyz]\s*[=:]?s\*)`, matches "x", "x:", "x=", with optional spaces
     // num: `([+-]?\d*\.?\d+)`, matches a number with optional decimal part, ".9" matches but "9." doesn't
-    // sep: `(?: +| *[,/] *|(?=[xyz]))`, matches a separator, which can be either:
-    // - 1+ spaces
-    // - ',' or '/' with optional spaces
+    // sep: `(?:\s+|\s*[,/]\s*|(?=[xyz]))`, matches a separator, which can be either:
+    // - 1+ whitespace
+    // - ',' or '/' with optional whitespace
     // - nothing, as long as the next number begins with a prefix (next char is in [xyz])
     // Complete pattern is `{prefix}?{num}{sep}{prefix}?{num}({sep}{prefix}?{num})?`
     // Prefixes are groups 1, 3, 5, numbers are groups 4, 5, 6, separator is non-capturing, groups 5 and 6 are optional
-    private static final Pattern PARSE_REGEX = Pattern.compile("([xyz] *[=:]? *)?([+-]?\\d*\\.?\\d+)(?: +| *[,/] *|(?=[xyz]))([xyz] *[=:]? *)?([+-]?\\d*\\.?\\d+)(?:(?: +| *[,/] *|(?=[xyz]))([xyz] *[=:]? *)?([+-]?\\d*\\.?\\d+))?", Pattern.CASE_INSENSITIVE);
+    private static final Pattern PARSE_REGEX = Pattern.compile("([xyz]\\s*[=:]?\\s*)?([+-]?\\d*\\.?\\d+)(?:\\s+|\\s*[,/]\\s*|(?=[xyz]))([xyz]\\s*[=:]?\\s*)?([+-]?\\d*\\.?\\d+)(?:(?:\\s+|\\s*[,/]\\s*|(?=[xyz]))([xyz]\\s*[=:]?\\s*)?([+-]?\\d*\\.?\\d+))?", Pattern.CASE_INSENSITIVE);
 
     /**
      * Parses a Vec2 or Vec3 from a string. The string must contain two/three <strong>numbers</strong>, each number
@@ -35,13 +35,13 @@ public abstract class Vec {
      * A decimal number that can be parsed by {@link Double#parseDouble(String)}.
      * Leading periods (".9") are allowed, but trailing periods ("9.") are not. A leading plus ("+") sign is allowed.
      * <h4>Prefix</h4>
-     * One of "x=", "x:", or "x" for any of x, y, or z, case-insensitive. Spaces are ignored.
+     * One of "x=", "x:", or "x" for any of x, y, or z, case-insensitive. Whitespace is ignored.
      * Prefixes may be used to specify numbers in any order, such as "y=1, z=2, x=7".
-     * However, coordinates must be used for all numbers, or none at all.
+     * However, prefixes must be used for all numbers, or none at all.
      * If no prefixes are used, then Vec3 coordinates are specified in x, y, z order, and Vec2 coordinates are
      * specified in x, z order.
      * <h4>Separator</h4>
-     * Numbers can be separated by spaces, commas, or forward slashes. Extra spaces are ignored.
+     * Numbers can be separated by whitespace, commas, or forward slashes. Extra whitespace is ignored.
      * If all numbers have a prefix, then a separator is not needed, such as in "x5y2z-3".
      * <h4>Brackets</h4>
      * The input string may start and end with one pair of matching brackets: "()", "[]", "{}", or "<>".
