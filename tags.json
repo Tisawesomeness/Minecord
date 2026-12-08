@@ -645,6 +645,9 @@
     "frog_food": [
       "minecraft:slime_ball"
     ],
+    "frostbite_preferred_weapons": [
+      "minecraft:ice_ball"
+    ],
     "furnace_fuel_bottom_takeable": [
       "minecraft:water_bucket",
       "minecraft:bucket"
@@ -777,11 +780,26 @@
     "iron_tool_materials": [
       "minecraft:iron_ingot"
     ],
+    "jukebox_containers": [
+      "minecraft:chest",
+      "minecraft:trapped_chest",
+      "minecraft:copper_chest",
+      "minecraft:exposed_copper_chest",
+      "minecraft:weathered_copper_chest",
+      "minecraft:oxidized_copper_chest",
+      "minecraft:waxed_copper_chest",
+      "minecraft:waxed_exposed_copper_chest",
+      "minecraft:waxed_weathered_copper_chest",
+      "minecraft:waxed_oxidized_copper_chest"
+    ],
     "jungle_logs": [
       "minecraft:jungle_log",
       "minecraft:jungle_wood",
       "minecraft:stripped_jungle_log",
       "minecraft:stripped_jungle_wood"
+    ],
+    "knocks_back_players_even_with_zero_damage": [
+      "minecraft:snowball"
     ],
     "lanterns": [
       "minecraft:lantern",
@@ -1164,15 +1182,18 @@
       "minecraft:mangrove_propagule",
       "minecraft:cherry_sapling",
       "minecraft:pale_oak_sapling",
+      "minecraft:poplar_sapling",
       "minecraft:azalea",
-      "minecraft:flowering_azalea",
-      "minecraft:poplar_sapling"
+      "minecraft:flowering_azalea"
     ],
     "shearable_from_copper_golem": [
       "minecraft:poppy"
     ],
     "sheep_food": [
       "minecraft:wheat"
+    ],
+    "sheep_wool_dyes": [
+      "#minecraft:dyes"
     ],
     "shovels": [
       "minecraft:diamond_shovel",
@@ -1264,6 +1285,9 @@
       "minecraft:blackstone_slab",
       "minecraft:polished_blackstone_slab",
       "minecraft:polished_blackstone_brick_slab",
+      "minecraft:calcite_slab",
+      "minecraft:polished_calcite_slab",
+      "minecraft:polished_calcite_brick_slab",
       "minecraft:cut_copper_slab",
       "minecraft:exposed_cut_copper_slab",
       "minecraft:weathered_cut_copper_slab",
@@ -1287,6 +1311,8 @@
       "minecraft:sulfur_slab",
       "minecraft:polished_sulfur_slab",
       "minecraft:sulfur_brick_slab",
+      "minecraft:packed_ice_brick_slab",
+      "minecraft:snow_brick_slab",
       "#minecraft:wool_slabs",
       "#minecraft:concrete_slabs"
     ],
@@ -1389,6 +1415,11 @@
       "minecraft:sulfur_stairs",
       "minecraft:polished_sulfur_stairs",
       "minecraft:sulfur_brick_stairs",
+      "minecraft:packed_ice_brick_stairs",
+      "minecraft:snow_brick_stairs",
+      "minecraft:calcite_stairs",
+      "minecraft:polished_calcite_stairs",
+      "minecraft:polished_calcite_brick_stairs",
       "#minecraft:wool_stairs",
       "#minecraft:concrete_stairs"
     ],
@@ -1434,7 +1465,8 @@
       "#minecraft:sulfur_cube_archetype/high_resistance",
       "#minecraft:sulfur_cube_archetype/explosive",
       "#minecraft:sulfur_cube_archetype/hot",
-      "#minecraft:sulfur_cube_archetype/slow_bouncy"
+      "#minecraft:sulfur_cube_archetype/slow_bouncy",
+      "#minecraft:sulfur_cube_archetype/cold"
     ],
     "swords": [
       "minecraft:diamond_sword",
@@ -1544,7 +1576,12 @@
       "minecraft:cinnabar_brick_wall",
       "minecraft:sulfur_wall",
       "minecraft:polished_sulfur_wall",
-      "minecraft:sulfur_brick_wall"
+      "minecraft:sulfur_brick_wall",
+      "minecraft:packed_ice_brick_wall",
+      "minecraft:snow_brick_wall",
+      "minecraft:calcite_wall",
+      "minecraft:polished_calcite_wall",
+      "minecraft:polished_calcite_brick_wall"
     ],
     "warped_stems": [
       "minecraft:warped_hyphae",

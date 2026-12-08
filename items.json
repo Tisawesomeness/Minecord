@@ -33253,5 +33253,388 @@
     "properties": {
       "version": "26.3"
     }
+  },
+  "minecraft.brittle_ice": {
+    "lang": {
+      "en_US": {
+        "display_name": "Brittle Ice"
+      }
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "minecraft.calcite_pillar": {
+    "lang": {
+      "en_US": {
+        "display_name": "Calcite Pillar"
+      }
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "minecraft.calcite_slab": {
+    "lang": {
+      "en_US": {
+        "display_name": "Calcite Slab"
+      }
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "minecraft.calcite_stairs": {
+    "lang": {
+      "en_US": {
+        "display_name": "Calcite Stairs"
+      }
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "minecraft.calcite_wall": {
+    "lang": {
+      "en_US": {
+        "display_name": "Calcite Wall"
+      }
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "minecraft.chiseled_packed_ice": {
+    "lang": {
+      "en_US": {
+        "display_name": "Chiseled Packed Ice"
+      }
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "minecraft.chiseled_soulshale": {
+    "lang": {
+      "en_US": {
+        "display_name": "Chiseled Soulshale"
+      }
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "minecraft.frostbite_spawn_egg": {
+    "lang": {
+      "en_US": {
+        "display_name": "Frostbite Spawn Egg"
+      }
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "minecraft.ice_ball": {
+    "lang": {
+      "en_US": {
+        "display_name": "Ice Ball"
+      }
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "minecraft.ice_crystal": {
+    "lang": {
+      "en_US": {
+        "display_name": "Ice Crystal"
+      }
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "minecraft.icicle": {
+    "lang": {
+      "en_US": {
+        "display_name": "Icicle"
+      }
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "minecraft.lingering_potion.effect.freezing": {
+    "lang": {
+      "en_US": {
+        "lore": "Freezing (0:11)",
+        "display_name": "Lingering Potion of Freezing"
+      }
+    },
+    "properties": {
+      "actual_id": "minecraft.lingering_potion",
+      "version": "26.4"
+    }
+  },
+  "minecraft.lingering_potion.effect.freezing.extended": {
+    "lang": {
+      "en_US": {
+        "lore": "Freezing (0:22)",
+        "display_name": "Lingering Potion of Freezing (extended)"
+      }
+    },
+    "properties": {
+      "image_key": "Lingering Potion of Freezing",
+      "actual_id": "minecraft.lingering_potion",
+      "version": "26.4"
+    }
+  },
+  "minecraft.music_disc_flurry": {
+    "lang": {
+      "en_US": {
+        "distinct_display_name": "Music Disc Flurry",
+        "lore": "Hyper Potions - Flurry",
+        "display_name": "Music Disc",
+        "name_conflict": true
+      }
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "minecraft.packed_ice_brick_slab": {
+    "lang": {
+      "en_US": {
+        "display_name": "Packed Ice Brick Slab"
+      }
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "minecraft.packed_ice_brick_stairs": {
+    "lang": {
+      "en_US": {
+        "display_name": "Packed Ice Brick Stairs"
+      }
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "minecraft.packed_ice_brick_wall": {
+    "lang": {
+      "en_US": {
+        "display_name": "Packed Ice Brick Wall"
+      }
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "minecraft.packed_ice_bricks": {
+    "lang": {
+      "en_US": {
+        "display_name": "Packed Ice Bricks"
+      }
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "minecraft.polished_calcite": {
+    "lang": {
+      "en_US": {
+        "display_name": "Polished Calcite"
+      }
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "minecraft.polished_calcite_brick_slab": {
+    "lang": {
+      "en_US": {
+        "display_name": "Polished Calcite Brick Slab"
+      }
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "minecraft.polished_calcite_brick_stairs": {
+    "lang": {
+      "en_US": {
+        "display_name": "Polished Calcite Brick Stairs"
+      }
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "minecraft.polished_calcite_brick_wall": {
+    "lang": {
+      "en_US": {
+        "display_name": "Polished Calcite Brick Wall"
+      }
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "minecraft.polished_calcite_bricks": {
+    "lang": {
+      "en_US": {
+        "display_name": "Polished Calcite Bricks"
+      }
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "minecraft.polished_calcite_slab": {
+    "lang": {
+      "en_US": {
+        "display_name": "Polished Calcite Slab"
+      }
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "minecraft.polished_calcite_stairs": {
+    "lang": {
+      "en_US": {
+        "display_name": "Polished Calcite Stairs"
+      }
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "minecraft.polished_calcite_wall": {
+    "lang": {
+      "en_US": {
+        "display_name": "Polished Calcite Wall"
+      }
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "minecraft.potion.effect.freezing": {
+    "lang": {
+      "en_US": {
+        "lore": "Freezing (0:45)",
+        "display_name": "Potion of Freezing"
+      }
+    },
+    "properties": {
+      "actual_id": "minecraft.potion",
+      "version": "26.4"
+    }
+  },
+  "minecraft.potion.effect.freezing.extended": {
+    "lang": {
+      "en_US": {
+        "lore": "Freezing (1:30)",
+        "display_name": "Potion of Freezing (extended)"
+      }
+    },
+    "properties": {
+      "image_key": "Potion of Freezing",
+      "actual_id": "minecraft.potion",
+      "version": "26.4"
+    }
+  },
+  "minecraft.snow_brick_slab": {
+    "lang": {
+      "en_US": {
+        "display_name": "Snow Brick Slab"
+      }
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "minecraft.snow_brick_stairs": {
+    "lang": {
+      "en_US": {
+        "display_name": "Snow Brick Stairs"
+      }
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "minecraft.snow_brick_wall": {
+    "lang": {
+      "en_US": {
+        "display_name": "Snow Brick Wall"
+      }
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "minecraft.snow_bricks": {
+    "lang": {
+      "en_US": {
+        "display_name": "Snow Bricks"
+      }
+    },
+    "properties": {
+      "version": "26.4"
+    }
+  },
+  "minecraft.splash_potion.effect.freezing": {
+    "lang": {
+      "en_US": {
+        "lore": "Freezing (0:45)",
+        "display_name": "Splash Potion of Freezing"
+      }
+    },
+    "properties": {
+      "actual_id": "minecraft.splash_potion",
+      "version": "26.4"
+    }
+  },
+  "minecraft.splash_potion.effect.freezing.extended": {
+    "lang": {
+      "en_US": {
+        "lore": "Freezing (1:30)",
+        "display_name": "Splash Potion of Freezing (extended)"
+      }
+    },
+    "properties": {
+      "image_key": "Splash Potion of Freezing",
+      "actual_id": "minecraft.splash_potion",
+      "version": "26.4"
+    }
+  },
+  "minecraft.tipped_arrow.effect.freezing": {
+    "lang": {
+      "en_US": {
+        "lore": "Freezing (0:05)",
+        "display_name": "Arrow of Freezing"
+      }
+    },
+    "properties": {
+      "actual_id": "minecraft.tipped_arrow",
+      "version": "26.4"
+    }
+  },
+  "minecraft.tipped_arrow.effect.freezing.extended": {
+    "lang": {
+      "en_US": {
+        "lore": "Freezing (0:11)",
+        "display_name": "Arrow of Freezing (extended)"
+      }
+    },
+    "properties": {
+      "image_key": "Arrow of Freezing",
+      "actual_id": "minecraft.tipped_arrow",
+      "version": "26.4"
+    }
   }
 }
