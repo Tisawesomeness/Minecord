@@ -33257,6 +33257,9 @@
   "minecraft.brittle_ice": {
     "lang": {
       "en_US": {
+        "search_names": [
+          "Unstable Ice"
+        ],
         "display_name": "Brittle Ice"
       }
     },
@@ -33287,6 +33290,9 @@
   "minecraft.calcite_stairs": {
     "lang": {
       "en_US": {
+        "search_names": [
+          "Calcite Stair"
+        ],
         "display_name": "Calcite Stairs"
       }
     },
@@ -33307,6 +33313,9 @@
   "minecraft.chiseled_packed_ice": {
     "lang": {
       "en_US": {
+        "search_names": [
+          "Packed Chiseled Ice"
+        ],
         "display_name": "Chiseled Packed Ice"
       }
     },
@@ -33317,6 +33326,9 @@
   "minecraft.chiseled_soulshale": {
     "lang": {
       "en_US": {
+        "search_names": [
+          "Soulshale"
+        ],
         "display_name": "Chiseled Soulshale"
       }
     },
@@ -33327,6 +33339,10 @@
   "minecraft.frostbite_spawn_egg": {
     "lang": {
       "en_US": {
+        "search_names": [
+          "Spawn Frostbite",
+          "Frostbite Egg"
+        ],
         "display_name": "Frostbite Spawn Egg"
       }
     },
@@ -33368,6 +33384,10 @@
     "lang": {
       "en_US": {
         "lore": "Freezing (0:11)",
+        "search_names": [
+          "Freezing Lingering Potion",
+          "Lingering Freezing Potion"
+        ],
         "display_name": "Lingering Potion of Freezing"
       }
     },
@@ -33380,6 +33400,28 @@
     "lang": {
       "en_US": {
         "lore": "Freezing (0:22)",
+        "search_names": [
+          "Extended Lingering Potion of Freezing",
+          "Lingering Extended Potion of Freezing",
+          "Lengthened Lingering Potion of Freezing",
+          "Lingering Lengthened Potion of Freezing",
+          "Lingering Potion of Freezing Extended",
+          "Lingering Potion of Freezing Lengthened",
+          "Lingering Potion of Freezing+",
+          "Lingering Potion of Freezing +",
+          "Lingering Potion of Extended Freezing",
+          "Lingering Potion of Lengthened Freezing",
+          "Extended Freezing Lingering Potion",
+          "Lingering Extended Freezing Potion",
+          "Extended Lingering Freezing Potion",
+          "Lengthened Freezing Lingering Potion",
+          "Lingering Lengthened Freezing Potion",
+          "Lengthened Lingering Freezing Potion",
+          "Freezing Lingering Potion Extended",
+          "Lingering Freezing Potion Extended",
+          "Freezing Lingering Potion Lengthened",
+          "Lingering Freezing Potion Lengthened"
+        ],
         "display_name": "Lingering Potion of Freezing (extended)"
       }
     },
@@ -33394,6 +33436,14 @@
       "en_US": {
         "distinct_display_name": "Music Disc Flurry",
         "lore": "Hyper Potions - Flurry",
+        "search_names": [
+          "Flurry Disc",
+          "Flurry Music Disc",
+          "Disc Flurry",
+          "Hyper Potions - Flurry",
+          "Hyper Potions Flurry",
+          "Flurry"
+        ],
         "display_name": "Music Disc",
         "name_conflict": true
       }
@@ -33415,6 +33465,9 @@
   "minecraft.packed_ice_brick_stairs": {
     "lang": {
       "en_US": {
+        "search_names": [
+          "Packed Ice Brick Stair"
+        ],
         "display_name": "Packed Ice Brick Stairs"
       }
     },
@@ -33435,6 +33488,9 @@
   "minecraft.packed_ice_bricks": {
     "lang": {
       "en_US": {
+        "search_names": [
+          "Packed Ice Brick"
+        ],
         "display_name": "Packed Ice Bricks"
       }
     },
@@ -33465,6 +33521,9 @@
   "minecraft.polished_calcite_brick_stairs": {
     "lang": {
       "en_US": {
+        "search_names": [
+          "Polished Calcite Brick Stair"
+        ],
         "display_name": "Polished Calcite Brick Stairs"
       }
     },
@@ -33485,6 +33544,9 @@
   "minecraft.polished_calcite_bricks": {
     "lang": {
       "en_US": {
+        "search_names": [
+          "Polished Calcite Brick"
+        ],
         "display_name": "Polished Calcite Bricks"
       }
     },
@@ -33505,6 +33567,9 @@
   "minecraft.polished_calcite_stairs": {
     "lang": {
       "en_US": {
+        "search_names": [
+          "Polished Calcite Stair"
+        ],
         "display_name": "Polished Calcite Stairs"
       }
     },
@@ -33526,6 +33591,9 @@
     "lang": {
       "en_US": {
         "lore": "Freezing (0:45)",
+        "search_names": [
+          "Freezing Potion"
+        ],
         "display_name": "Potion of Freezing"
       }
     },
@@ -33538,6 +33606,20 @@
     "lang": {
       "en_US": {
         "lore": "Freezing (1:30)",
+        "search_names": [
+          "Extended Potion of Freezing",
+          "Lengthened Potion of Freezing",
+          "Potion of Freezing Extended",
+          "Potion of Freezing Lengthened",
+          "Potion of Freezing+",
+          "Potion of Freezing +",
+          "Potion of Extended Freezing",
+          "Potion of Lengthened Freezing",
+          "Extended Freezing Potion",
+          "Lengthened Freezing Potion",
+          "Freezing Potion Extended",
+          "Freezing Potion Lengthened"
+        ],
         "display_name": "Potion of Freezing (extended)"
       }
     },
@@ -33550,6 +33632,9 @@
   "minecraft.snow_brick_slab": {
     "lang": {
       "en_US": {
+        "search_names": [
+          "Snow Bricks Slab"
+        ],
         "display_name": "Snow Brick Slab"
       }
     },
@@ -33560,6 +33645,11 @@
   "minecraft.snow_brick_stairs": {
     "lang": {
       "en_US": {
+        "search_names": [
+          "Snow Bricks Stairs",
+          "Snow Bricks Stair",
+          "Snow Brick Stair"
+        ],
         "display_name": "Snow Brick Stairs"
       }
     },
@@ -33570,6 +33660,9 @@
   "minecraft.snow_brick_wall": {
     "lang": {
       "en_US": {
+        "search_names": [
+          "Snow Bricks Wall"
+        ],
         "display_name": "Snow Brick Wall"
       }
     },
@@ -33580,6 +33673,9 @@
   "minecraft.snow_bricks": {
     "lang": {
       "en_US": {
+        "search_names": [
+          "Snow Brick"
+        ],
         "display_name": "Snow Bricks"
       }
     },
@@ -33591,6 +33687,10 @@
     "lang": {
       "en_US": {
         "lore": "Freezing (0:45)",
+        "search_names": [
+          "Freezing Splash Potion",
+          "Splash Freezing Potion"
+        ],
         "display_name": "Splash Potion of Freezing"
       }
     },
@@ -33603,6 +33703,28 @@
     "lang": {
       "en_US": {
         "lore": "Freezing (1:30)",
+        "search_names": [
+          "Extended Splash Potion of Freezing",
+          "Splash Extended Potion of Freezing",
+          "Lengthened Splash Potion of Freezing",
+          "Splash Lengthened Potion of Freezing",
+          "Splash Potion of Freezing Extended",
+          "Splash Potion of Freezing Lengthened",
+          "Splash Potion of Freezing+",
+          "Splash Potion of Freezing +",
+          "Splash Potion of Extended Freezing",
+          "Splash Potion of Lengthened Freezing",
+          "Extended Freezing Splash Potion",
+          "Splash Extended Freezing Potion",
+          "Extended Splash Freezing Potion",
+          "Lengthened Freezing Splash Potion",
+          "Splash Lengthened Freezing Potion",
+          "Lengthened Splash Freezing Potion",
+          "Freezing Splash Potion Extended",
+          "Splash Freezing Potion Extended",
+          "Freezing Splash Potion Lengthened",
+          "Splash Freezing Potion Lengthened"
+        ],
         "display_name": "Splash Potion of Freezing (extended)"
       }
     },
@@ -33616,6 +33738,11 @@
     "lang": {
       "en_US": {
         "lore": "Freezing (0:05)",
+        "search_names": [
+          "Freezing Tipped Arrow",
+          "Freezing Arrow",
+          "Tipped Arrow of Freezing"
+        ],
         "display_name": "Arrow of Freezing"
       }
     },
@@ -33628,6 +33755,32 @@
     "lang": {
       "en_US": {
         "lore": "Freezing (0:11)",
+        "search_names": [
+          "Extended Tipped Arrow of Freezing",
+          "Extended Arrow of Freezing",
+          "Lengthened Tipped Arrow of Freezing",
+          "Lengthened Arrow of Freezing",
+          "Tipped Arrow of Freezing Extended",
+          "Arrow of Freezing Extended",
+          "Tipped Arrow of Freezing Lengthened",
+          "Arrow of Freezing Lengthened",
+          "Tipped Arrow of Freezing+",
+          "Arrow of Freezing+",
+          "Tipped Arrow of Freezing +",
+          "Arrow of Freezing +",
+          "Tipped Arrow of Extended Freezing",
+          "Arrow of Extended Freezing",
+          "Tipped Arrow of Lengthened Freezing",
+          "Arrow of Lengthened Freezing",
+          "Extended Freezing Tipped Arrow",
+          "Extended Freezing Arrow",
+          "Lengthened Freezing Tipped Arrow",
+          "Lengthened Freezing Arrow",
+          "Freezing Tipped Arrow Extended",
+          "Freezing Arrow Extended",
+          "Freezing Tipped Arrow Lengthened",
+          "Freezing Arrow Lengthened"
+        ],
         "display_name": "Arrow of Freezing (extended)"
       }
     },
