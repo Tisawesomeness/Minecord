@@ -55,6 +55,7 @@ public class Registry {
                     new ProfileCommand(),
                     new HistoryCommand(),
                     new UuidCommand(),
+                    new OfflineUuidCommand(),
                     new SkinCommand(),
                     new CapeCommand(),
                     new RenderCommand(RenderType.AVATAR),

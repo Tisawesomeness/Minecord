@@ -2,6 +2,7 @@ package com.tisawesomeness.minecord.util;
 
 import lombok.NonNull;
 
+import java.nio.charset.StandardCharsets;
 import java.util.Optional;
 import java.util.OptionalInt;
 import java.util.OptionalLong;
@@ -283,6 +284,15 @@ public final class UuidUtils {
         long msb = (((long) a) << Integer.SIZE) | MathUtils.castWithoutSignExtension(b);
         long lsb = (((long) c) << Integer.SIZE) | MathUtils.castWithoutSignExtension(d);
         return new UUID(msb, lsb);
+    }
+
+    /**
+     * Generates the UUID used in offline mode for the given username
+     * @param username Player username, does not need to belong to a real player
+     * @return The UUID
+     */
+    public static @NonNull UUID generateOfflineUUID(String username) {
+        return UUID.nameUUIDFromBytes(("OfflinePlayer:" + username).getBytes(StandardCharsets.UTF_8));
     }
 
 }
